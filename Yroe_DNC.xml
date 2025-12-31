@@ -1,0 +1,716 @@
+<ashitacast>
+
+	<settings>
+		<buffupdate>true</buffupdate>
+		<statusupdate>true</statusupdate>
+		<hpupdate>true</hpupdate>
+		<autoupdate>true</autoupdate>
+	</settings>
+	
+    <init>
+		<command>/addon load autows</command>
+		<command delay="1000">/autows set "Rudra's Storm"</command>
+		<command delay="1000">/autows tpMax 999</command>
+		<command delay="1000">/autows start</command>
+        <command delay="1000">/macro book 14</command>
+		<command delay="2000">/lockstyleset 14</command>
+		<command delay="2500">/unload autora</command>
+    </init>
+
+	<variables>
+	    <var name="Weapon">A</var>
+	    <var name="Gear">Regain</var>
+	    <var name="Town">Regain</var>
+	    <var name="Engaged">Hybrid</var>
+	    <var name="Refresh">200</var>
+	    <var name="Step">2</var>
+	    <var name="JA">On</var>
+	    <var name="Steps">Off</var> 
+	    <var name="Saber Dance">On</var>
+	    <var name="Apex">Off</var>
+	    <var name="Food">Red Curry Bun</var>
+	    <var name="Presto">Ready</var>
+	    <var name="HasteSamba">Ready</var>
+	    <var name="Reverse">Ready</var>
+	    <var name="Climactic">Ready</var>
+	    <var name="NoFootRise">Ready</var>
+	    <var name="SaberDance">Ready</var>
+	    <var name="AggressorBerserk">Ready</var>
+	</variables>
+	
+	<sets>
+		<include>
+			<item quantity="12">Panacea</item>
+			<item quantity="12">Remedy</item>
+			<item quantity="12">Holy Water</item>
+			<item quantity="12">Silent Oil</item>
+			<item quantity="12">Prism Powder</item>
+			<item quantity="all">Red Curry Bun</item>
+		</include>
+		<set name="A">
+			<main>Aeneas</main>
+			<sub>Centovente</sub>
+		</set>
+		<set name="A2">
+			<main>Aeneas</main>
+			<sub>Crepuscular Knife</sub>
+		</set>
+		<set name="A3">
+			<main>Aeneas</main>
+			<sub>Gleti's Knife</sub>
+		</set>
+	    <set name="Moving">
+		    <ring2>Shneddick Ring</ring2>
+		</set>
+		<set name="Trance">
+			<head>Horos Tiara +3</head>
+		</set>
+		<set name="No Foot Rise">
+			<body>Horos T. Shoes +3</body>
+		</set>
+		<set name="Fan Dance">
+			<hands>Horos Bangles +3</hands>
+		</set>
+		<set name="Saber Dance">
+			<legs>Horos Tights +3</legs>
+		</set>
+		<set name="Closed Position">
+			<feet>Horos T. Shoes +3</feet>
+		</set>
+		<set name="Climactic Flourish">
+			<head>Maculele Tiara +2</head>
+		</set>
+		<set name="Striking Flourish">
+			<body>Macu. Casaque +2</body>
+		</set>
+		<set name="Reverse Flourish">
+			<hands>Macu. Bangles +2</hands>
+			<back augment="S3916568718">Toetapper Mantle</back>
+		</set>
+		<set name="Tactical Parry">
+			<legs>Maculele Tights +2</legs>
+		</set>
+		<set name="Feather Step">
+			<feet>Macu. Toe Sh. +2</feet>
+		</set>
+		<set name="Step">
+			<ammo>C. Palug Stone</ammo>
+			<head>Malignance Chapeau</head>
+			<body>Malignance Tabard</body>
+			<hands>Gazu Bracelets +1</hands>
+			<legs>Malignance Tights</legs>
+			<feet>Horos T. Shoes +3</feet>
+			<neck>Etoile Gorget +2</neck>
+			<waist>Kentarch Belt +1</waist>
+			<ear1>Mache Earring +1</ear1>
+			<ear2>Odr Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back augment="S79266176080385612583567">Senuna's Mantle</back>
+		</set>
+		<set name="DT">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Nyame Helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Etoile Gorget +2</neck>
+			<waist>Engraved Belt</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Infused Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Shneddick Ring</ring2>
+			<back augment="S2554632705541542727">Senuna's Mantle</back>
+		</set>
+		<set name="Regain">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Turms Cap +1</head>
+			<body>Gleti's Cuirass</body>
+			<hands>Gleti's Gauntlets</hands>
+			<legs>Gleti's Breeches</legs>
+			<feet>Gleti's Boots</feet>
+			<neck>Rep. Plat. Medal</neck>
+			<waist>Engraved Belt</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Infused Earring</ear2>
+			<ring1>Defending Ring</ring1>
+			<ring2>Shneddick Ring</ring2>
+			<back augment="S2554632705541542727">Senuna's Mantle</back>
+		</set>
+		<set name="Hybrid">
+			<ammo>Coiste Bodhar</ammo>
+			<head>Malignance Chapeau</head>
+			<body>Malignance Tabard</body>
+			<hands>Malignance Gloves</hands>
+			<legs>Malignance Tights</legs>
+			<feet>Macu. Toe Sh. +2</feet>
+			<neck>Etoile Gorget +2</neck>
+			<waist>Gerdr Belt +1</waist>
+			<ear1>Sherida Earring</ear1>
+			<ear2>Eabani Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back augment="S79266176080385612583567">Senuna's Mantle</back>
+		</set>
+		<set name="Hybrid.HasteSamba">
+			<ammo>Coiste Bodhar</ammo>
+			<head>Malignance Chapeau</head>
+			<body>Malignance Tabard</body>
+			<hands>Malignance Gloves</hands>
+			<legs>Malignance Tights</legs>
+			<feet>Macu. Toe Sh. +2</feet>
+			<neck>Etoile Gorget +2</neck>
+			<waist>Gerdr Belt +1</waist>
+			<ear1>Crep. Earring</ear1>
+			<ear2>Telos Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back augment="S79266176080385612583567">Senuna's Mantle</back>
+		</set>
+		<set name="WS">
+			<ammo>Coiste Bodhar</ammo>
+			<head>Nyame Helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Etoile Gorget +2</neck>
+			<waist>Kentarch Belt +1</waist>
+			<ear1>Moonshade Earring</ear1>
+			<ear2>Odr Earring</ear2>
+			<ring1>Epaminondas's Ring</ring1>
+			<ring2>Cornelia's Ring</ring2>
+			<back augment="S2554632705541542727">Senuna's Mantle</back>
+		</set>
+		<set name="Gust Slash" baseset="Hybrid.HasteSamba">
+		</set>
+		<set name="Phalanx">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Nyame Helm</head>
+			<body augment="S19173945442304">Taeon Tabard</body>
+			<hands augment="S2796897064806624646">Herculean Gloves</hands>
+			<legs augment="S279705735046454164">Herculean Trousers</legs>
+			<feet augment="S19173272392192">Herculean Boots</feet>
+			<neck>Loricate Torque +1</neck>
+			<waist>Engraved Belt</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Eabani Earring</ear2>
+			<ring1>Defending Ring</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back augment="S2554632705541542727">Senuna's Mantle</back>
+		</set>
+		<set name="Hybrid-30Haste">
+			<ammo>Coiste Bodhar</ammo>
+			<head>Malignance Chapeau</head>
+			<body>Macu. Casaque +2</body>
+			<hands>Malignance Gloves</hands>
+			<legs>Malignance Tights</legs>
+			<feet>Macu. Toe Sh. +2</feet>
+			<neck>Etoile Gorget +2</neck>
+			<waist>Gerdr Belt +1</waist>
+			<ear1>Suppanomimi</ear1>
+			<ear2>Eabani Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back augment="S79266176080385612583567">Senuna's Mantle</back>
+		</set>
+		<set name="Hybrid-HasteSamba-30Haste">
+			<ammo>Coiste Bodhar</ammo>
+			<head>Malignance Chapeau</head>
+			<body>Malignance Tabard</body>
+			<hands>Malignance Gloves</hands>
+			<legs>Malignance Tights</legs>
+			<feet>Macu. Toe Sh. +2</feet>
+			<neck>Etoile Gorget +2</neck>
+			<waist>Gerdr Belt +1</waist>
+			<ear1>Sherida Earring</ear1>
+			<ear2>Eabani Earring</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back augment="S79266176080385612583567">Senuna's Mantle</back>
+		</set>
+	</sets>
+	
+	<idlegear>
+		<equip set="$Weapon" />
+		<equip set="$Gear" />
+	    <if e_area="Bast*|Metal*|*d'Oria|Chateau*|Wind*|Heaven*|Port *|*Jeuno|Ru'Lude*|*Adoulin|Selbina|Mhaura|Norg|Rabao">
+		    <equip set="$Town" />
+			<equip>
+				<ring2>Shneddick Ring</ring2>
+			</equip>
+		</if>
+	    <if e_area="*Adoulin">
+			<equip>
+				<body>Councilor's Garb</body>
+			</equip>
+		</if>
+		<if p_subjob="WHM|BLM|RDM|PLD|DRK|SMN|BLU|SCH|GEO|RUN">
+		    <if p_mp="<150">
+			    <equip set="Refresh" />
+		    </if>
+		</if>
+		<if advanced="$Craft=On">
+		    <equip set="$CraftGear" />
+		</if>
+	    <if p_ismoving="True">
+		    <equip set="Moving" />
+		</if>
+		<if p_status="engaged">
+            <equip set="$Engaged" />
+		    <if buffactive="370|Haste Samba">
+				<equip set="Hybrid.HasteSamba" />
+			</if>
+			<if advanced="$Haste=30">
+		        <if buffactive="370|Haste Samba">
+				    <equip set="Hybrid-HasteSamba-30Haste" />
+			    </if>
+				<else>
+				    <equip set="Hybrid-30Haste" />
+				</else>
+			</if>
+		</if>
+	</idlegear>
+
+	<jobability>
+		<if buffactive="4|paralysis">
+			<setvar name="Paralyzed" value="%ad_name" />
+			<cancel />
+            <command delay="1000">/item remedy</command>			
+            <command delay="4000">/ja $Paralyzed</command>
+		</if>
+	    <equip set="%ad_name" />
+	    <if ad_name="Haste Samba">
+		    <registerbuff id="370" />
+		</if>
+	    <if ad_name="Grand Pas">
+		    <registerbuff id="507" />
+		</if>
+	    <elseif ad_name="Climactic Flourish">
+		    <registerbuff id="381" />
+		    <registerbuff id="382" />
+		    <registerbuff id="383" />
+		    <registerbuff id="384" /><!--Register Finishing moves 1 to 4 for Reverse Flourish to use 5 or 6+ only-->
+		    <registerbuff id="443" />
+			<if buffactive="507|Grand Pas">
+		        <clearbuff id="381" />
+		        <clearbuff id="382" />
+		        <clearbuff id="383" />
+		        <clearbuff id="384" />
+			</if>
+		</elseif>
+	    <elseif ad_name="Saber Dance">
+		    <registerbuff id="410" />
+		</elseif>
+	    <elseif ad_name="No Foot Rise">
+		</elseif>
+	    <elseif ad_name="*step|* Step">
+		    <equip set="Step" />
+	        <if ad_name="Feather Step">
+	            <equip set="%ad_name" />
+		    </if>
+		</elseif>
+	    <elseif ad_name="*Jig|*Jig II">
+		    <equip set="Jig" />
+	        <if ad_name="Spectral Jig">
+		        <if buffactive="Sneak">
+                    <cancel />
+                    <command>/cancel 71</command>
+                    <command delay="1000">/ja "%ad_name" %at_id</command>
+			    </if>
+		    </if>
+		</elseif>
+	    <elseif ad_name="*Waltz*">
+		    <if buffactive="410|Saber Dance">
+			    <setvar name="Saber Dance" value="Off" />
+                <cancel />
+                <command>/cancel 410</command>
+                <command delay="1000">/ja "%ad_name" %at_id</command>
+			</if>
+		</elseif>
+	    <elseif ad_name="*Jump|Jump">
+		    <equip set="Jump" />
+		</elseif>
+	</jobability>
+
+	<weaponskill>
+		<equip set="WS" />
+	    <equip set="%ad_name" />
+		<if p_tp=">1349">
+		    <equip>
+			    <ear1>Ishvara Earring</ear1>
+			</equip>
+		</if>
+		<if buffactive="443|Climactic Flourish">
+		    <equip set="Climactic Flourish" />
+		</if>
+		<if advanced="$JA=On">
+		    <if advanced="$Apex=Off" t_name="Apex*">
+                <command>/autows tpMax 3000</command>
+			    <addtochat color="7">[Cleave] Changing Target to Locus. /apex to enable Apex</addtochat>
+			    <cancel />
+                <command delay="1000">/a locus</command>
+                <command delay="2000">/autows tpMax 999</command>
+		    </if>
+		    <if advanced="$UseFood=On" buffactive="!Food">
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/food</command>
+		    </if>
+		    <elseif advanced="$Steps=On" advanced="$Presto=Ready" advanced="$Attacks>=10">
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/presto</command>
+                <command delay="2500">/step</command>
+                <command delay="3500">/autows tpMax 999</command>
+		    </elseif>
+		    <elseif advanced="$HasteSamba=Ready" buffactive="!370|!Haste Samba">
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/hastesamba</command>
+                <command delay="2000">/autows tpMax 999</command>
+		    </elseif>
+		    <elseif advanced="$Saber Dance=On" advanced="$SaberDance=Ready">
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/saberdance</command>
+                <command delay="2000">/autows tpMax 999</command>
+		    </elseif>
+		    <elseif p_subjob="WAR" p_subjoblevel=">0" advanced="$AggressorBerserk=Ready">
+			    <setvar name="Cleave" value="Off" />
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/aggressorberserk</command>
+	        </elseif>
+		    <elseif advanced="$Climactic=Ready" buffactive="385|588" buffactive="!443|!Climactic Flourish">
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/climactic</command>
+                <command delay="2000">/autows tpMax 999</command>
+		    </elseif>
+		    <elseif advanced="$Reverse=Ready" buffactive="385|588" buffactive="!381|!382|!383|!384">
+                <command delay="3500">/reverse</command>
+		    </elseif>
+		    <elseif advanced="$NoFootRise=Ready" buffactive="!588">
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/nofootrise</command>
+                <command delay="2000">/autows tpMax 999</command>
+		    </elseif>
+		</if>
+		<elseif advanced="$SP=On" t_hpp=">0" buffactive="507|Grand Pas">
+		    <if buffactive="!443|!Climactic Flourish">
+                <command>/autows tpMax 3000</command>
+			    <cancel />
+                <command delay="1000">/climactic</command>
+                <command delay="2000">/autows tpMax 999</command>
+		    </if>
+		</elseif>
+		<if t_distance=">4">
+			<cancel />
+			<addtochat color="159">The %t_name is out of %ad_name range.</addtochat>
+		</if>
+	</weaponskill>	
+	
+	<inputcommands>
+		<cmd input="/addchat ">
+			<addtochat color="7">%arg1</addtochat>
+		</cmd>
+	    <cmd input="/food">
+			<command>/item $Food</command>
+            <command delay="4000">/autows tpMax 999</command>
+		</cmd>
+	    <cmd input="/presto">
+			<command>/ja Presto</command>
+			<command>/ac var set Presto Recast</command>
+			<command delay="15000">/ac var set Presto Ready</command>
+		</cmd>
+	    <cmd input="/hastesamba">
+			<command>/ja Haste Samba</command>
+			<command>/ac var set HasteSamba Recast</command>
+			<command delay="60000">/ac var set HasteSamba Ready</command>
+		</cmd>
+	    <cmd input="/climactic">
+			<command>/ja Climactic Flourish</command>
+			<command>/ac var set Climactic Recast</command>
+			<command delay="90000">/ac var set Climactic Ready</command>
+		</cmd>
+	    <cmd input="/reverse">
+			<command>/ja Reverse Flourish</command>
+			<command>/ac var set Reverse Recast</command>
+			<command delay="30000">/ac var set Reverse Ready</command>
+		</cmd>
+	    <cmd input="/nofootrise">
+			<command>/ja No Foot Rise</command>
+			<command>/ac var set NoFootRise Recast</command>
+			<command delay="180000">/ac var set NoFootRise Ready</command>
+		</cmd>
+	    <cmd input="/saberdance">
+			<command>/ja Saber Dance</command>
+			<command>/ac var set SaberDance Recast</command>
+			<command delay="180000">/ac var set SaberDance Ready</command>
+		</cmd>
+	    <cmd input="/aggressorberserk">
+			<setvar name="AggressorBerserk" value="Recast" />
+		    <command>/ja aggressor</command>
+            <command delay="2000">/ja berserk</command>
+            <command delay="4000">/autows tpMax 999</command>
+			<command delay="300000">/ac var set AggressorBerserk Ready</command>
+		</cmd>
+	    <cmd input="/apex">
+		    <if advanced="$Apex=Off">
+			    <setvar name="Apex" value="On" />
+		    </if>
+		    <else>
+			    <setvar name="Apex" value="Off" />
+		    </else>
+			<addtochat color="7">Apex $Apex</addtochat>
+		</cmd>
+	    <cmd input="/sd">
+		    <if advanced="$Saber Dance=On">
+			    <setvar name="Saber Dance" value="Off" />
+                <command>/cancel 410</command>
+		    </if>
+		    <else>
+			    <setvar name="Saber Dance" value="On" />
+                <command>/ja saber dance</command>
+		    </else>
+			<addtochat color="7">Saber Dance $Saber Dance</addtochat>
+		</cmd>
+	    <cmd input="/step">
+			<setvar name="Attacks" value="0" />
+			<if advanced="$Step=1">
+				<command>/ja Quickstep</command>
+			</if>
+			<elseif advanced="$Step=2">
+				<command>/ja Box Step</command>
+			</elseif>
+			<elseif advanced="$Step=3">
+				<command>/ja Stutter Step</command>
+			</elseif>
+			<elseif advanced="$Step=4">
+				<command>/ja Feather Step</command>
+			</elseif>
+		</cmd>
+	    <cmd input="/steps">
+			<if advanced="$Steps=Off">
+			    <setvar name="Step" value="2" />
+			    <setvar name="Steps" value="On" />
+			    <setvar name="Attacks" value="20" />
+			    <command>/oe add === Area:|/zoned</command>
+				<command>/oe add Lethargic Daze (lv.10)|/ac var set Step 2</command><!--Evasion Down-->
+				<command>/oe add Lethargic Daze (lv.5)|/ac var set Step 1</command><!--Evasion Down-->
+				<command>/oe add Sluggish Daze (lv.10)|/ac var set Step 1</command><!--Defense Down-->
+				<command>/oe add Sluggish Daze (lv.5)|/ac var set Step 2</command><!--Defense Down-->
+				<command>/oe add defeats|/defeats</command>
+				<command>/oe add defeats the Bozzetto Mine|/ignore-defeats</command>
+				<command>/oe add %p_name hits|/ac var inc Attacks 1</command>
+				<command>/oe add %p_name scores|/ac var inc Attacks 1</command>
+				<command>/oe add %p_name misses|/ac var inc Attacks 1</command>
+			    <addtochat color="7">Steps now $Steps</addtochat>
+			</if>
+		</cmd>
+	    <cmd input="/zoned">
+			<setvar name="Step" value="0" />
+			<setvar name="Steps" value="Off" />
+			<command delay="15000">/zoned2</command>
+		</cmd>
+	    <cmd input="/zoned2">
+			<command>/oe remove === Area:</command>
+		    <command>/oe remove Lethargic Daze (lv.10)</command>
+			<command>/oe remove Lethargic Daze (lv.5)</command>
+			<command>/oe remove Sluggish Daze (lv.10)</command>
+			<command>/oe remove Sluggish Daze (lv.5)</command>
+			<command>/oe remove defeats</command>
+			<command>/oe remove defeats the Bozzetto Mine</command>
+			<command>/oe remove %p_name hits</command>
+			<command>/oe remove %p_name scores</command>
+			<command>/oe remove %p_name misses</command>
+		</cmd>
+	    <cmd input="/defeats">
+			<command>/ac var set Attacks 10</command>
+			<command>/ac var set Step 2</command>
+		</cmd>
+	    <cmd input="/ignore-defeats">
+			<command delay="1000">/ac var set Attacks 0</command>
+			<command delay="1000">/ac var set Step 2</command>
+		</cmd>
+	    <cmd input="/sp">
+		    <if advanced="$SP=On">
+			    <setvar name="SP" value="Off" />
+			    <setvar name="JA" value="On" />
+                <command>/autows tpMax 999</command>
+		    </if>
+		    <else>
+			    <setvar name="SP" value="On" />
+			    <setvar name="JA" value="Off" />
+                <command>/autows tpMax 3000</command>
+		    </else>
+			<addtochat color="7">JA $JA SP $SP</addtochat>
+		</cmd>
+	    <cmd input="/sp2">
+			<command>/ja Climactic Flourish</command>
+			<command delay="1000">/-ws</command>
+			<command delay="4500">/ja Reverse Flourish</command>
+			<command delay="5500">/ja Grand Pas</command>
+			<command delay="6500">/-ws</command>
+			<command delay="10000">/ja Reverse Flourish</command>
+			<command delay="11000">/-ws</command>
+			<command delay="14500">/ja Trance</command>
+			<command delay="15500">/-ws</command>
+			<command delay="19000">/ja Reverse Flourish</command>
+			<command delay="20000">/-ws</command>
+			<command delay="23500">/ja Reverse Flourish</command>
+			<command delay="24500">/-ws</command>
+			<command delay="25000">/autows set "Rudra's Storm"</command>
+			<command delay="25000">/autows start</command>
+			<command delay="25000">/autows tpMax 999</command>
+			<command delay="35000">/sp</command>
+		</cmd>
+		<cmd input="/test">
+		    <if buffactive="40|41">
+			    <addtochat color="7">buffactive Protect or Shell</addtochat>
+			</if>
+		</cmd>
+		<cmd input="/-ws">
+			<command>/ws Rudra's Storm</command>
+		</cmd>
+		<cmd input="/-ws2">
+			<command>/ws Shark Bite</command>
+		</cmd>
+		<cmd input="/-ws3">
+			<command>/ws Wasp Sting</command>
+		</cmd>
+		<cmd input="/-ws-2">
+		    <if advanced="$WS=SharkBite">
+			    <setvar name="WS" value="RudrasStorm" />
+				<command>/ws Shark Bite</command>
+		    </if>
+		    <else>
+			    <setvar name="WS" value="SharkBite" />
+				<command>/ws Rudra's Storm</command>
+		    </else>
+		</cmd>
+		<cmd input="/wpn ">
+			<setvar name="Weapon" value="%arg1" />
+			<addtochat color="7">Weapon now %arg1</addtochat>
+		</cmd>
+		<cmd input="/gear ">
+			<setvar name="Gear" value="%arg1" />
+			<addtochat color="7">Gear now %arg1</addtochat>
+		</cmd>
+		<cmd input="/town ">
+			<setvar name="Town" value="%arg1" />
+			<addtochat color="7">Town now %arg1</addtochat>
+		</cmd>
+		<cmd input="/mp ">
+			<setvar name="Refresh" value="%arg1" />
+			<addtochat color="7">Refresh Threshhold now $Refresh</addtochat>
+		</cmd>
+		<cmd input="/aws ">
+			<command>/addon unload autows</command>
+			<command delay="1000">/addon unload autows2</command>
+			<command delay="2000">/unload autora</command>
+		    <if advanced="%arg1=2">
+			    <setvar name="Weapon" value="P" />
+				<command delay="3000">/addon load autows</command>
+				<command delay="4000">/autows set "Ruthless Stroke"</command>
+				<command delay="4000">/autows tpMax 1749</command>
+				<command delay="5000">/oe add %p_name readies Ruthless Stroke|/autows set "Rudra's Storm"</command>
+				<command delay="5000">/oe add %p_name readies Rudra's Storm|/autows set "Ruthless Stroke"</command>
+			</if>
+			<else>
+			    <command>/oe remove %p_name readies Rudra's Storm</command>
+			    <command>/oe remove %p_name readies Ruthless Stroke</command>
+			</else>
+		</cmd>
+		<cmd input="/aita">
+		    <if advanced="$Aita=On">
+			    <setvar name="Aita" value="Off" />
+			    <command>/oe remove Aita readies Flaming Kick</command>
+			    <command>/oe remove Aita readies Flashflood</command>
+			    <command>/oe remove Aita readies Icy Grasp</command>
+			    <command>/oe remove Aita readies Eroding Flesh</command>
+			    <command>/oe remove Aita readies Fulminous Smash</command>
+			    <command>/oe remove Degei readies Flaming Kick</command>
+			    <command>/oe remove Degei readies Flashflood</command>
+			    <command>/oe remove Degei readies Icy Grasp</command>
+			    <command>/oe remove Degei readies Eroding Flesh</command>
+			    <command>/oe remove Degei readies Fulminous Smash</command>
+			    <command delay="1000">/unload No-ckback</command>
+			</if>
+			<else>
+			    <setvar name="Aita" value="On" />
+			    <command>/oe add Aita readies Flaming Kick|/exec Aita.Water</command>
+			    <command>/oe add Aita readies Flashflood|/exec Aita.Thunder</command>
+			    <command>/oe add Aita readies Icy Grasp|/exec Aita.Fire</command>
+			    <command>/oe add Aita readies Eroding Flesh|/exec Aita.Aero</command>
+			    <command>/oe add Aita readies Fulminous Smash|/exec Aita.Stone</command>
+			    <command>/oe add Degei readies Flaming Kick|/exec Aita.Water</command>
+			    <command>/oe add Degei readies Flashflood|/exec Aita.Thunder</command>
+			    <command>/oe add Degei readies Icy Grasp|/exec Aita.Fire</command>
+			    <command>/oe add Degei readies Eroding Flesh|/exec Aita.Aero</command>
+			    <command>/oe add Degei readies Fulminous Smash|/exec Aita.Stone</command>
+			    <command delay="1000">/load No-ckback</command>
+			</else>
+		</cmd>
+	    <cmd input="/ami">
+		    <if advanced="$Ami=On">
+			    <setvar name="Ami" value="Off" />
+			    <command>/oe remove defeats the Aminon</command>
+			    <command>/oe remove Aminon falls</command>
+				<command>/oe remove was defeated</command>
+				<command>/oe remove %p_name hits the Aminon</command>
+			    <command>/oe remove %p_name readies Ruthless Stroke</command>
+			    <command>/oe remove %p_name readies Rudra's Storm</command>
+				<command>/oe remove Lethargic Daze (lv.10)</command>
+				<command>/oe remove Sluggish Daze (lv.10)</command>
+				<command>/oe remove Weakened Daze (lv.5)</command>
+				<command>/oe remove Sluggish Daze effect wears</command>
+				<command>/repeat stop</command>
+				<command>/autows set "Ruthless Stroke"</command>
+			</if>
+			<else>
+			    <setvar name="Ami" value="On" />
+			    <setvar name="Weapon" value="P" />
+			    <command>/oe remove %p_name readies Exudation</command>
+			    <command>/oe remove %p_name's Aftermath: Lv.3</command>
+				<command>/oe add defeats the Aminon|/amibot</command>
+				<command>/oe add Aminon falls|/ami</command>
+				<command>/oe add was defeated|/ami</command>
+				<command>/oe add Lethargic Daze (lv.10)|/ac var set Step 2</command>
+				<command>/oe add Sluggish Daze (lv.10)|/ac var set Step 3</command>
+				<command>/oe add Weakened Daze (lv.5)|/ac var set Step 1</command>
+				<command>/oe add Sluggish Daze effect wears|/ac var set Step 1</command>
+				<command>/ac var set Step 1</command>
+				<command>/oe add %p_name hits the Aminon|/exec attackoff</command>
+				<command>/oe add %p_name readies Ruthless Stroke|/exec Aminon.post.Ruthless.Stroke</command>
+				<command>/oe add %p_name readies Rudra's Storm|/exec Aminon.post.Rudras.Storm</command>
+				<command>/repeat set /aminon.ws</command>
+				<command>/repeat cycle 5000</command>
+				<command>/addon load autows</command>
+				<command delay="1000">/autows set "Ruthless Stroke"</command>
+				<command delay="1000">/autows tpMax 999</command>
+				<command delay="2000">/load No-ckback</command>
+				<command delay="2000">/repeat start</command>
+			</else>
+			<addtochat color="7">Ami now $Ami</addtochat>
+		</cmd>
+	    <cmd input="/aminon.ws">
+			<if p_tp=">1599">
+				<command>/a &lt;bt&gt;</command>
+			</if>
+		</cmd>
+	    <cmd input="/nn">
+		    <if advanced="$nn=on">
+			    <setvar name="nn" value="Off" />
+			    <command>/unload No-ckback</command>
+			</if>
+			<else>
+			    <setvar name="nn" value="On" />
+				<command>/load No-ckback</command>
+			</else>
+		</cmd>
+	</inputcommands>
+</ashitacast>
