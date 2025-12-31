@@ -1,0 +1,1018 @@
+<ashitacast>
+
+	<settings>
+		<buffupdate>true</buffupdate>
+		<statusupdate>true</statusupdate>
+		<hpupdate>true</hpupdate>
+		<autoupdate>true</autoupdate>
+	</settings>
+	
+    <init>
+		<command>/macro book 13</command>
+		<command delay="1000">/lockstyleset 13</command>
+	    <command delay="2000">/addon unload autows</command>
+	    <command delay="2500">/unload autora</command>
+    </init>
+
+	<variables>
+	    <var name="Weapon">M</var>
+	    <var name="Shield">Aegis</var>
+	    <var name="Gear">MDB2</var>
+	    <var name="Town">MDB2</var>
+		<var name="Engaged">Hybrid</var>
+	    <var name="Cure">CureSID</var>
+	    <var name="Enmity">Flash|Jettatura|Blank Gaze|Foil|Pflug|Valation|Valiance|Swordplay|$Enm2</var>
+	    <var name="Enm2">Absorb*|Stun|Bind|Blind|Sleep|Asir|Drain|Poison|Bio*|$Enm3</var>
+	    <var name="Enm3">Invincible|Sentinal|Rampart|Majesty|Fealty|Chivalry|Divine Emblem|$Enm4</var>
+		<var name="Enm4">Shield Bash|Sepulcher|Palisade|Intervene|Last Resort|Souleater|Weapon Bash|Provoke|Warcry|Arcane Circle</var>
+	    <var name="MDB">Aminon</var>
+	    <var name="AE">Locus*|Apex*</var>
+	    <var name="MP">200</var>
+	    <var name="Vim Torque">Off</var>
+	    <var name="Food">Gyudon</var>
+	    <var name="Reprisal">Reprisal</var>
+	    <var name="Cleave">On</var>
+	    <var name="Garb">On</var>
+	    <var name="Phalanx">Phalanx</var>
+	</variables>
+	
+	<sets>
+		<include>
+			<item quantity="12">Panacea</item>
+			<item quantity="12">Remedy</item>
+			<item quantity="12">Holy Water</item>
+			<item quantity="12">Silent Oil</item>
+			<item quantity="12">Prism Powder</item>
+			<item quantity="all">Gyudon</item>
+			<item quantity="all">C. Snow Cone</item>
+		    <item>Reraiser</item>
+		    <item>Hi-Reraiser</item>
+		    <item>Super Reraiser</item>
+		</include>
+		<set name="R">
+	        <main>Excalibur</main>
+		</set>
+		<set name="M">
+	        <main>Burtgang</main>
+		</set>
+		<set name="AE">
+			<main>Malevolence</main>
+		</set>
+		<set name="Aegis">
+	        <sub>Aegis</sub>
+		</set>
+		<set name="Prime">
+			<sub>Duban</sub>
+		</set>
+		<set name="Rampart">
+			<head>Cab. Coronet +3</head>
+		</set>
+		<set name="Fealty">
+			<body>Cab. Surcoat +3</body>
+		</set>
+		<set name="Shield Bash">
+			<hands>Cab. Gauntlets +3</hands>
+		</set>
+		<set name="Chivalry">
+			<hands>Cab. Gauntlets +3</hands>
+		</set>
+		<set name="Invincible">
+			<legs>Cab. Breeches +3</legs>
+		</set>
+		<set name="Sentinel">
+			<feet>Cab. Leggings +3</feet>
+		</set>
+		<set name="Holy Circle">
+			<feet>Rev. Leggings +1</feet>
+		</set>
+	    <set name="Moving">
+		    <ring2>Shneddick Ring +1</ring2>
+		</set>
+		<set name="Protect">
+			<body>Shab. Cuirass +1</body>
+			<hands>Regal Gauntlets</hands>
+		</set>
+		<set name="Haste" baseset="Reprisal">
+		</set>
+		<set name="Shell" baseset="Reprisal">
+		</set>
+		<set name="Phalanx">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Yorium Barbuta</head>
+			<body>Yorium Cuirass</body>
+			<hands>Souv. Handsch. +1</hands>
+			<legs>Sakpata's Cuisses</legs>
+			<feet>Souveran Schuhs +1</feet>
+			<neck>Incanter's Torque</neck>
+			<waist>Audumbla Sash</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Mimir Earring</ear2>
+			<ring1>Gelatinous Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back>Weard Mantle</back>
+		</set>
+		<set name="SID">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Souv. Schaller +1</head>
+			<body>Nyame Mail</body>
+			<hands>Chev. Gauntlets +3</hands>
+			<legs>Founder's Hose</legs>
+			<feet augment="S114921120231459">Odyssean Greaves</feet>
+			<neck>Moonlight Necklace</neck>
+			<waist>Audumbla Sash</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Chev. Earring +1</ear2>
+			<ring1>Gelatinous Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S81375005874690612583463">Rudianos's Mantle</back>
+		</set>
+		<set name="CureSID">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Souv. Schaller +1</head>
+			<body>Nyame Mail</body>
+			<hands>Macabre Gaunt. +1</hands>
+			<legs>Founder's Hose</legs>
+			<feet>Odyssean Greaves</feet>
+			<neck>Loricate Torque +1</neck>
+			<waist>Audumbla Sash</waist>
+			<ear1>Nourish. Earring +1</ear1>
+			<ear2>Tuisto Earring</ear2>
+			<ring1>Gelatinous Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S2555484239612583753">Rudianos's Mantle</back>
+		</set>
+		<set name="Reprisal">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Souv. Schaller +1</head>
+			<body>Shab. Cuirass +1</body>
+			<hands>Regal Gauntlets</hands>
+			<legs>Founder's Hose</legs>
+			<feet augment="S114921120231459">Odyssean Greaves</feet>
+			<neck>Loricate Torque +1</neck>
+			<waist>Cornelia's Belt</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Chev. Earring +1</ear2>
+			<ring1>Gelatinous Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S2555484239612583564">Rudianos's Mantle</back>
+		</set>
+		<set name="Stoneskin">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Chev. Armet +3</head>
+			<body>Nyame Mail</body>
+			<hands>Chev. Gauntlets +3</hands>
+			<legs>Haven Hose</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Stone Gorget</neck>
+			<waist>Siegel Sash</waist>
+			<ear1>Earthcry Earring</ear1>
+			<ear2>Chev. Earring +1</ear2>
+			<ring1>Gelatinous Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S81375005874690612583463">Rudianos's Mantle</back>
+		</set>
+		<set name="CureEnmity">
+			<ammo>Staunch Tathlum +1</ammo>
+			<head>Loess Barbuta +1</head>
+			<body>Souv. Cuirass +1</body>
+			<hands>Macabre Gaunt. +1</hands>
+			<legs>Founder's Hose</legs>
+			<feet augment="S114921120231459">Odyssean Greaves</feet>
+			<neck>Moonlight Necklace</neck>
+			<waist>Audumbla Sash</waist>
+			<ear1>Mendi. Earring</ear1>
+			<ear2>Nourish. Earring +1</ear2>
+			<ring1>Gelatinous Ring +1</ring1>
+			<ring2>Defending Ring</ring2>
+			<back augment="S2555484239612583753">Rudianos's Mantle</back>
+		</set>
+		<set name="Precast">
+			<ammo>Sapience Orb</ammo>
+			<head>Carmine Mask +1</head>
+			<body augment="S680300579">Odyss. Chestplate</body>
+			<hands>Leyline Gloves</hands>
+			<legs>Enif Cosciales</legs>
+			<feet augment="S114921120231459">Odyssean Greaves</feet>
+			<neck>Orunmila's Torque</neck>
+			<waist>Plat. Mog. Belt</waist>
+			<ear1>Loquac. Earring</ear1>
+			<ear2>Enchntr. Earring +1</ear2>
+			<ring1>Kishar Ring</ring1>
+			<ring2>Rahab Ring</ring2>
+			<back augment="S2555484239612583564">Rudianos's Mantle</back>
+		</set>
+		<set name="DT">
+			<ammo>Eluder's Sachet</ammo>
+			<head>Chev. Armet +3</head>
+			<body>Adamantite Armor</body>
+			<hands>Chev. Gauntlets +3</hands>
+			<legs>Chev. Cuisses +2</legs>
+			<feet>Chev. Sabatons +2</feet>
+			<neck>Warder's Charm +1</neck>
+			<waist>Plat. Mog. Belt</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Chev. Earring +1</ear2>
+			<ring1>Fortified Ring</ring1>
+			<ring2>Apeile Ring +1</ring2>
+			<back augment="S81375005874690612583463">Rudianos's Mantle</back>
+		</set>
+		<set name="Atonement" baseset="Enmity">
+		</set>
+		<set name="Aeolian Edge">
+			<ammo>Ghastly Tathlum +1</ammo>
+			<head>Nyame Helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Baetyl Pendant</neck>
+			<waist>Skrymir Cord +1</waist>
+			<ear1>Moonshade Earring</ear1>
+			<ear2>Friomisi Earring</ear2>
+			<ring1>Epaminondas's Ring</ring1>
+			<ring2>Cornelia's Ring</ring2>
+			<back augment="S81383595743748541542727">Rudianos's Mantle</back>
+		</set>
+		<set name="Knights of Round">
+			<ammo>Oshasha's Treatise</ammo>
+			<head>Nyame Helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Rep. Plat. Medal</neck>
+			<waist>Sailfi Belt +1</waist>
+			<ear1>Ishvara Earring</ear1>
+			<ear2>Thrud Earring</ear2>
+			<ring1>Sroda Ring</ring1>
+			<ring2>Cornelia's Ring</ring2>
+			<back augment="S81366415088128612583751">Rudianos's Mantle</back>
+		</set>
+		<set name="WS">
+			<ammo>Oshasha's Treatise</ammo>
+			<head>Nyame Helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Rep. Plat. Medal</neck>
+			<waist>Sailfi Belt +1</waist>
+			<ear1>Moonshade Earring</ear1>
+			<ear2>Thrud Earring</ear2>
+			<ring1>Sroda Ring</ring1>
+			<ring2>Cornelia's Ring</ring2>
+			<back augment="S81366415088128612583751">Rudianos's Mantle</back>
+		</set>
+		<set name="Refresh.DT">
+			<ammo>Homiliary</ammo>
+			<head>Chev. Armet +3</head>
+			<body>Souv. Cuirass +1</body>
+			<hands>Regal Gauntlets</hands>
+			<legs>Chev. Cuisses +2</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Loricate Torque +1</neck>
+			<waist>Fucho-no-Obi</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Chev. Earring +1</ear2>
+			<ring1>Stikini Ring +1</ring1>
+			<ring2>Stikini Ring +1</ring2>
+			<back>Moonlight Cape</back>
+		</set>
+		<set name="Enmity">
+			<ammo>Sapience Orb</ammo>
+			<head>Loess Barbuta +1</head>
+			<body>Souv. Cuirass +1</body>
+			<hands>Souv. Handsch. +1</hands>
+			<legs>Chev. Cuisses +2</legs>
+			<feet>Chev. Sabatons +2</feet>
+			<neck>Moonlight Necklace</neck>
+			<waist>Cornelia's Belt</waist>
+			<ear1>Trux Earring</ear1>
+			<ear2>Cryptic Earring</ear2>
+			<ring1>Supershear Ring</ring1>
+			<ring2>Apeile Ring +1</ring2>
+			<back augment="S81375005874690612583463">Rudianos's Mantle</back>
+		</set>
+		<set name="Hybrid">
+			<ammo>Coiste Bodhar</ammo>
+			<head>Chev. Armet +3</head>
+			<body>Chev. Cuirass +2</body>
+			<hands>Chev. Gauntlets +3</hands>
+			<legs>Chev. Cuisses +2</legs>
+			<feet>Chev. Sabatons +2</feet>
+			<neck>Combatant's Torque</neck>
+			<waist>Sailfi Belt +1</waist>
+			<ear1>Odnowa Earring +1</ear1>
+			<ear2>Chev. Earring +1</ear2>
+			<ring1>Chirich Ring +1</ring1>
+			<ring2>Chirich Ring +1</ring2>
+			<back augment="S79266176080385612583567">Rudianos's Mantle</back>
+		</set>
+		<set name="Holy">
+			<ammo>Ghastly Tathlum +1</ammo>
+			<head>Nyame Helm</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Baetyl Pendant</neck>
+			<waist>Skrymir Cord +1</waist>
+			<ear1>Crematio Earring</ear1>
+			<ear2>Friomisi Earring</ear2>
+			<ring1>Stikini Ring +1</ring1>
+			<ring2>Metamor. Ring +1</ring2>
+			<back augment="S81383595743748541542727">Rudianos's Mantle</back>
+		</set>
+		<set name="MDB">
+			<ammo>Ghastly Tathlum +1</ammo>
+			<head>Valorous Mask</head>
+			<body>Nyame Mail</body>
+			<hands>Nyame Gauntlets</hands>
+			<legs>Nyame Flanchard</legs>
+			<feet>Nyame Sollerets</feet>
+			<neck>Rep. Plat. Medal</neck>
+			<waist>Carrier's Sash</waist>
+			<ear1>Lugra Earring +1</ear1>
+			<ear2>Sanare Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2>Roller's Ring</ring2>
+			<back augment="S81383595743748541542727">Rudianos's Mantle</back>
+		</set>
+		<set name="MDB-HP">
+			<ammo augment="O2456978194432343">Ghastly Tathlum +1</ammo>
+			<head augment="O1529771261952443">Nyame Helm</head>
+			<body>Adamantite Armor</body>
+			<hands augment="O1529771261952445">Nyame Gauntlets</hands>
+			<legs augment="O1529771261952446">Nyame Flanchard</legs>
+			<feet augment="O1529771261952447">Nyame Sollerets</feet>
+			<neck>Warder's Charm +1</neck>
+			<waist>Plat. Mog. Belt</waist>
+			<ear1 augment="O2456978194432367">Odnowa Earring +1</ear1>
+			<ear2>Tuisto Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2 augment="O2456978194432310">Apeile Ring +1</ring2>
+			<back>Moonlight Cape</back>
+		</set>
+		<set name="MDB2">
+			<main augment="O85899345920232">Burtgang</main>
+			<sub augment="M0">Aegis</sub>
+			<ammo augment="O2456978194432343">Ghastly Tathlum +1</ammo>
+			<head>Chev. Armet +3</head>
+			<body>Adamantite Armor</body>
+			<hands>Chev. Gauntlets +3</hands>
+			<legs>Chev. Cuisses +2</legs>
+			<feet>Chev. Sabatons +2</feet>
+			<neck>Warder's Charm +1</neck>
+			<waist>Plat. Mog. Belt</waist>
+			<ear1 augment="O2456978194432367">Odnowa Earring +1</ear1>
+			<ear2>Tuisto Earring</ear2>
+			<ring1>Shadow Ring</ring1>
+			<ring2 augment="O2456978194432310">Apeile Ring +1</ring2>
+			<back>Moonlight Cape</back>
+		</set>
+	</sets>
+	
+	<idlegear>
+		<equip set="$Weapon" />
+		<equip set="$Shield" />
+		<equip set="$Gear" />
+	    <if e_area="Bast*|Metal*|*d'Oria|Chateau*|Wind*|Heaven*|Port *|*Jeuno|Ru'Lude*|*Adoulin|Selbina|Mhaura|Norg|Rabao">
+		    <equip set="$Town" />
+		</if>
+	    <if e_area="*Adoulin|Mog Garden" advanced="$Garb=On">
+			<equip>
+				<body>Councilor's Garb</body>
+			</equip>
+		</if>
+		<if t_name="$MDB">
+			<setvar name="Gear" value="MDB" />
+			<setvar name="Engaged" value="MDB" />
+			<setvar name="Shield" value="Aegis" />
+		</if>
+		<elseif t_name="$AE">
+			<setvar name="EW" value="On" />
+			<setvar name="Gear" value="DT" />
+			<setvar name="Engaged" value="DT" />
+			<setvar name="Shield" value="Prime" />
+			<setvar name="Vim Torque" value="Off" />
+			<setvar name="Hippo Socks" value="On" />
+			<setvar name="EngageWeapon" value="AE" />
+		</elseif>
+		<elseif t_name="Ongo">
+			<setvar name="Engaged" value="MACC-Regain" />
+		</elseif>
+		<if advanced="$Craft=On">
+		    <equip set="$CraftGear" />
+		</if>
+	    <if p_ismoving="True">
+			<equip set="Moving" />
+		</if>
+		<if p_status="engaged">
+            <equip set="$Engaged" />
+			<if advanced="$EW=On">
+			    <equip set="$EngageWeapon" />
+			</if>
+		    <if t_name="$MDB">
+		    </if>
+		    <if advanced="$Vim Torque=On" p_hp=">999">
+			    <equip>
+				    <neck>Vim Torque +1</neck>
+			    </equip>
+			</if>
+		</if>
+	    <if p_mp="<$MP">
+		    <equip set="Refresh.DT" />
+		</if>
+	    <if advanced="$Hippo Socks=On" p_status="idle" buffactive="!Flee">
+            <equip>
+			    <feet>Hippo. Socks +1</feet>
+            </equip>
+		</if>
+		<if mode="OR" buffactive="7|petrification" buffactive="10|stun" buffactive="28|terror">
+			<equip set="M" />
+			<equip set="DT" />
+		    <if t_name="Triboulex|Skomora|Ongo">
+		        <equip set="$Weapon" />
+		        <equip set="$Shield" />
+			</if>
+		</if>
+	</idlegear>
+
+	<jobability>
+		<if ad_name="$Enmity">
+		    <equip set="Enmity" />
+		</if>
+		<equip set="%ad_name" />
+	</jobability>
+
+	<premagic>
+		<equip set="Precast" />
+		<if ad_skill="enhancingmagic">
+            <equip>
+			    <waist>Siegel Sash</waist>
+            </equip>
+		</if>
+		<elseif ad_skill="healingmagic" ad_name="Cure*|Curag*">
+            <equip>
+			    <ear1>Mendi. Earring</ear1>
+			    <ear2>Nourish. Earring +1</ear2>
+            </equip>
+		    <if advanced="$CureCheat=On">
+			    <if ad_name="Cure III|Cure IV">
+			        <setvar name="Cure" value="CureEnmity" />
+			    </if>
+		    </if>
+		</elseif>
+		<if ad_name="Flash" advanced="$Flash!=1">
+		    <if t_name="Esurient Botulus">
+                <command>/Botulus</command>
+		    </if>
+		    <elseif t_name="Dhartok">
+                <command>/Dhartok</command>
+		    </elseif>
+		    <elseif t_name="Ghatjot">
+                <command>/Ghatjot</command>
+		    </elseif>
+		    <elseif t_name="Triboulex">
+                <command>/Triboulex</command>
+		    </elseif>
+		    <elseif t_name="Skomora">
+                <command>/Skomora</command>
+		    </elseif>
+		</if>
+		<elseif ad_name="Banishga" advanced="$Banishga!=1">
+		    <if t_name="Cachaemic*">
+                <command>/Cachaemic</command>
+		    </if>
+		</elseif>
+		<if buffactive="6|silence">
+			<setvar name="Silenced" value="%ad_name" />
+			<setvar name="Target" value="%at_name" />
+			<cancel />
+            <command>/item remedy</command>			
+            <command delay="3000">/ma $Silenced $Target</command>
+		</if>
+	</premagic>
+		
+	<midmagic>
+		<equip set="DT" />
+		<equip set="%ad_name" />
+		<if ad_skill="healingmagic" ad_name="Cure*|Healing Breeze|Curaga*">
+		    <equip set="$Cure" />
+		</if>
+		<elseif ad_skill="EnhancingMagic">
+		    <if ad_name="Protect*">
+			    <equip set="Protect" />
+				<if advanced="$Protect Loose TP=Yes">
+                    <equip>
+			            <sub>Duban</sub>
+                    </equip>
+				</if>
+			</if>
+		    <elseif ad_name="Shell*">
+			    <equip set="Shell" />
+			</elseif>
+		    <elseif ad_name="Phalanx">
+			    <equip set="Phalanx" />
+			</elseif>
+		    <elseif ad_name="Stoneskin">
+			    <equip set="Stoneskin" />
+			</elseif>
+		</elseif>
+		<if ad_name="$Enmity">
+		    <equip set="Enmity" />
+		</if>
+		<elseif ad_name="Holy*|Banish|Banish II">
+		    <equip set="Holy" />
+		</elseif>
+		<elseif ad_name="Diaga|Poisonga|Sleepga|Geist Wall|Stinking Gas|Sheep Song|Stonega|Banishga|Cocoon|Bomb Toss">
+		    <equip set="SID" />
+		</elseif>
+		<if t_name="Ongo" p_hp=">999">
+            <equip>
+			    <head>Valorous Mask</head>
+			    <neck>Vim Torque +1</neck>
+            </equip>
+		</if>
+	</midmagic>
+
+	<weaponskill>
+	    <equip set="WS" />
+		<equip set="%ad_name" />
+		<if ad_name="Aeolian Edge">
+		    <if mode="OR" e_weatherelement="Wind" e_dayelement="Wind">
+			    <equip>
+			        <waist>Hachirin-no-Obi</waist>
+			    </equip>
+			</if>
+			<if p_tp=">2749">
+				<equip>
+				    <ear1>Thrud Earring</ear1>
+				</equip>
+			</if>
+			<if t_name="Apex*" advanced="$Apex!=On">
+                <command>/autows tpMax 3000</command>	    
+			    <cancel />
+                <command delay="1000">/a locus</command>
+                <command delay="2000">/autows tpMax 2999</command>
+			</if>
+			<elseif t_name="Apex*|Locus*" advanced="$Cleave=On">
+		        <if advanced="$UseFood=On" buffactive="!Food">
+			        <setvar name="Cleave" value="Off" />
+                    <command>/autows tpMax 3000</command>
+			        <cancel />
+                    <command delay="1000">/food</command>
+		        </if>
+		        <elseif advanced="$Reprisal=Reprisal">
+			        <setvar name="Cleave" value="Off" />
+                    <command>/autows tpMax 3000</command>
+			        <cancel />
+                    <command delay="1000">/reprisal</command>
+				</elseif>	
+		        <elseif advanced="$Phalanx=Phalanx">
+			        <setvar name="Cleave" value="Off" />
+                    <command>/autows tpMax 3000</command>
+			        <cancel />
+                    <command delay="1000">/phalanx</command>
+				</elseif>
+			</elseif>
+		</if>
+		<elseif ad_name="Savage Blade">
+			<if p_tp=">2749">
+				<equip>
+				    <ear1>Ishvara Earring</ear1>
+				</equip>
+			</if>
+			<if advanced="(%e_time>=18.00)|(%e_time<6.00)">
+				<equip>
+				    <ear2>Lugra Earring +1</ear2>
+				</equip>
+			    <if p_tp=">2749">
+				    <equip>
+				        <ear1>Thrud Earring</ear1>
+				    </equip>
+			    </if>
+			</if>
+		</elseif>
+		<elseif ad_name="Imperator">
+			<if p_tp=">2749">
+				<equip>
+				    <ear1>Ishvara Earring</ear1>
+				</equip>
+			</if>
+			<if advanced="(%e_time>=18.00)|(%e_time<6.00)">
+				<equip>
+				    <ear2>Lugra Earring +1</ear2>
+				</equip>
+			    <if p_tp=">2749">
+				    <equip>
+				        <ear1>Thrud Earring</ear1>
+				    </equip>
+			    </if>
+			</if>
+		</elseif>
+	</weaponskill>
+	
+	<inputcommands>
+		<cmd input="/addchat ">
+			<addtochat color="7">%arg1</addtochat>
+		</cmd>
+		<cmd input="/auto-hate">
+		    <command>/repeat set /hate</command>
+		    <command>/oe add defeats|/repeat stop</command>
+		    <command>/oe add === Area:|/zoned</command>
+            <command delay="1000">/repeat cycle 2000</command>
+            <command delay="1000">/repeat start</command>
+		</cmd>
+		<cmd input="/hate">
+		    <if advanced="$JA!=True">
+			    <setvar name="JA" value="True" />
+		        <if advanced="$Sentinel!=True">
+			        <setvar name="Sentinel" value="True" />
+			        <command>/ja Sentinel</command>
+                    <command delay="250000">/ac var set Sentinel Ready</command>
+			    </if>
+		        <elseif advanced="$Palisade!=True">
+			        <setvar name="Palisade" value="True" />
+			        <command>/ja Palisade</command>
+                    <command delay="300000">/ac var set Palisade Ready</command>
+			    </elseif>
+		        <elseif advanced="$Rampart!=True">
+			        <setvar name="Rampart" value="True" />
+			        <command>/ja Rampart</command>
+                    <command delay="180000">/ac var set Rampart Ready</command>
+			    </elseif>
+		        <elseif advanced="$Majesty!=True">
+			        <setvar name="Majesty" value="True" />
+			        <command>/ja Majesty</command>
+                    <command delay="175000">/ac var set Majesty Ready</command>
+			    </elseif>
+                <command delay="1000">/ac var set JA Ready</command>
+			</if>
+		    <if advanced="$Casting!=True" advanced="$Sentinel=True" advanced="$Palisade=True" advanced="$Rampart=True" advanced="$Majesty=True">
+			    <setvar name="Casting" value="True" />
+		        <if advanced="$CastCure!=True">
+			        <setvar name="CastCure" value="True" />
+			        <command>/ma "Cure III" &lt;me&gt;</command>
+                    <command delay="25000">/ac var set CastCure Ready</command>
+			    </if>
+		        <elseif advanced="$CastReprisal!=True">
+			        <setvar name="CastReprisal" value="True" />
+			        <command>/ma reprisal</command>
+                    <command delay="70000">/ac var set CastReprisal Ready</command>
+			    </if>
+		        <elseif advanced="$CastFlash!=True">
+			        <setvar name="CastFlash" value="True" />
+			        <command>/ma flash</command>
+                    <command delay="12000">/ac var set CastFlash Ready</command>
+			    </elseif>
+		        <elseif advanced="$CastFoil!=True">
+			        <setvar name="CastFoil" value="True" />
+			        <command>/ma Foil</command>
+                    <command delay="12000">/ac var set CastFoil Ready</command>
+			    </elseif>
+                <command delay="4000">/ac var set Casting Ready</command>
+			</if>
+		</cmd>
+	    <cmd input="/zoned">
+			<command delay="15000">/zoned2</command>
+		</cmd>
+	    <cmd input="/zoned2">
+			<command>/oe remove defeats</command>
+			<command>/oe remove === Area:</command>
+		</cmd>
+	    <cmd input="/phalanx">
+		    <if advanced="$Phalanx-Caster=Self">
+			    <command>/ma phalanx</command>
+			    <command>/ac var set Phalanx IsOn</command>
+                <command delay="6000">/ac var set Cleave On</command>
+                <command delay="6000">/autows tpMax 2999</command>
+			    <command delay="120000">/ac var set Phalanx Phalanx</command>
+				<addtochat color="7">[Cleave] Phalanx.</addtochat>
+			</if>
+		    <elseif e_area="*Ruins">
+			    <command>/msp /exec buff/cleave/cleave-copy</command>
+			    <command>/ac var set Phalanx IsOn</command>
+                <command delay="6000">/ja Sentinel</command>
+                <command delay="8000">/ws aeolian edge</command>
+                <command delay="12000">/ja palisade</command>
+                <command delay="14000">/ja rampart</command>
+                <command delay="24000">/ac var set Cleave On</command>
+                <command delay="24000">/autows tpMax 2999</command>
+			    <command delay="600000">/ac var set Phalanx Phalanx</command>
+				<addtochat color="7">[Cleave Ruins] Buffs.</addtochat>
+			</elseif>
+			<else>
+			    <command>/msp /exec buff/cleave/cleave</command>
+			    <command>/ac var set Phalanx IsOn</command>
+                <command delay="6000">/ja Sentinel</command>
+                <command delay="8000">/ws aeolian edge</command>
+                <command delay="12000">/ja palisade</command>
+                <command delay="14000">/ja rampart</command>
+                <command delay="24000">/ac var set Cleave On</command>
+                <command delay="24000">/autows tpMax 2999</command>
+			    <command delay="600000">/ac var set Phalanx Phalanx</command>
+				<addtochat color="7">[Cleave] Buffs.</addtochat>
+			</else>
+		</cmd>
+	    <cmd input="/food">
+			<command>/item $Food</command>
+            <command delay="4000">/ac var set Cleave On</command>
+            <command delay="4000">/autows tpMax 999</command>
+		</cmd>
+	    <cmd input="/reprisal">
+			<command>/ma reprisal</command>
+			<command>/ac var set Reprisal OnRecast</command>
+            <command delay="4000">/ac var set Cleave On</command>
+            <command delay="4000">/autows tpMax 2999</command>
+			<command delay="80000">/ac var set Reprisal Reprisal</command>
+		</cmd>
+		<cmd input="/cure">
+		    <if advanced="$Cure=CureSID">
+			    <setvar name="Cure" value="CureEnmity" />
+			</if>
+			<else>
+			    <setvar name="Cure" value="CureSID" />
+			</else>
+			<addtochat color="7">Cure now $Cure</addtochat>
+		</cmd>
+		<cmd input="/cure3">
+		    <equip set="Low-HP" />
+			<command>/ma "Cure III" &lt;me&gt;</command>
+		</cmd>
+		<cmd input="/cure4">
+		    <equip set="Low-HP" />
+			<command>/ma "Cure IV" &lt;me&gt;</command>
+		</cmd>
+		<cmd input="/shield">
+		    <if advanced="$Shield=Prime">
+			    <setvar name="Shield" value="Aegis" />
+			</if>
+		    <elseif advanced="$Shield=Aegis">
+			    <setvar name="Shield" value="Srivatsa" />
+			</elseif>
+		    <elseif advanced="$Shield=Srivatsa">
+			    <setvar name="Shield" value="Blurred" />
+			</elseif>
+			<else>
+			    <setvar name="Shield" value="Prime" />
+			</else>
+			<addtochat color="7">Shield now $Shield</addtochat>
+		</cmd>
+		<cmd input="/wpn">
+		    <if advanced="$Weapon=M">
+			    <setvar name="Weapon" value="Re" />
+			</if>
+		    <elseif advanced="$Weapon=Re">
+			    <setvar name="Weapon" value="R" />
+			</elseif>
+		    <elseif advanced="$Weapon=R">
+			    <setvar name="Weapon" value="S" />
+			</elseif>
+			<else>
+			    <setvar name="Weapon" value="M" />
+			</else>
+			<addtochat color="7">Weapon now $Weapon</addtochat>
+		</cmd>
+		<cmd input="/wpn ">
+			<setvar name="Weapon" value="%arg1" />
+			<addtochat color="7">Weapon now %arg1</addtochat>
+		</cmd>
+		<cmd input="/gear ">
+			<setvar name="Gear" value="%arg1" />
+			<addtochat color="7">Gear now %arg1</addtochat>
+		</cmd>
+		<cmd input="/town ">
+			<setvar name="Town" value="%arg1" />
+			<addtochat color="7">Town Gear now %arg1</addtochat>
+		</cmd>
+		<cmd input="/hippo">
+		    <if advanced="$Hippo Socks=On">
+			    <setvar name="Hippo Socks" value="Off" />
+			</if>
+			<else>
+			    <setvar name="Hippo Socks" value="On" />
+			</else>
+			<addtochat color="7">Hippo Socks now $Hippo Socks</addtochat>
+		</cmd>
+	    <cmd input="/Protect">
+		    <if advanced="$Protect Loose TP=Yes">
+			    <setvar name="Protect Loose TP" value="No" />
+			</if>
+			<else>
+			    <setvar name="Protect Loose TP" value="Yes" />
+			</else>
+			<addtochat color="7">Protect Loose TP now $Protect Loose TP</addtochat>
+		</cmd>
+	    <cmd input="/regain">
+		    <if advanced="$Regain Sphere=On">
+			    <setvar name="Regain Sphere" value="Full-Time" />
+			</if>
+		    <elseif advanced="$Regain Sphere=Full-Time">
+			    <setvar name="Regain Sphere" value="Off" />
+			</elseif>
+			<else>
+			    <setvar name="Regain Sphere" value="On" />
+			</else>
+			<addtochat color="7">Regain Sphere now $Regain Sphere</addtochat>
+		</cmd>
+		<cmd input="/Botulus">
+		    <if advanced="$Botulus=On">
+			    <setvar name="Botulus" value="Off" />
+			    <setvar name="Flash" value="0" />
+			    <command>/oe remove Esurient Botulus readies</command>
+			    <command>/oe remove defeats</command>
+			</if>
+			<else>
+			    <setvar name="Botulus" value="On" />
+			    <setvar name="Flash" value="1" />
+			    <command>/oe add Esurient Botulus readies|/ws "Flat Blade"</command>
+			    <command>/oe add defeats|/Botulus</command>
+			    <command delay="1000">/autows stop</command>
+			</else>
+		</cmd>
+		<cmd input="/Dhartok">
+		    <if advanced="$Dhartok=On">
+			    <setvar name="Dhartok" value="Off" />
+			    <setvar name="Flash" value="0" />
+			    <command>/oe remove defeats</command>
+			    <command>/autows stop</command>
+			</if>
+			<else>
+			    <setvar name="Dhartok" value="On" />
+			    <setvar name="Flash" value="1" />
+			    <setvar name="Weapon" value="R" />
+			    <command>/oe add defeats|/Dhartok</command>
+				<command>/addon load autows</command>
+			    <command delay="1000">/autows start</command>
+				<command delay="1000">/autows tpMax 999</command>
+				<command delay="1000">/autows set "Knights of Round"</command>
+			</else>
+		</cmd>
+		<cmd input="/Ghatjot">
+		    <if advanced="$Ghatjot=On">
+			    <setvar name="Ghatjot" value="Off" />
+			    <setvar name="Flash" value="0" />
+			    <command>/oe remove defeats</command>
+			    <command>/autows stop</command>
+			</if>
+			<else>
+			    <setvar name="Ghatjot" value="On" />
+			    <setvar name="Flash" value="1" />
+			    <setvar name="Weapon" value="R" />
+			    <command>/oe add defeats|/Ghatjot</command>
+				<command>/addon load autows</command>
+			    <command delay="1000">/autows start</command>
+				<command delay="1000">/autows tpMax 999</command>
+				<command delay="1000">/autows set "Knights of Round"</command>
+			</else>
+		</cmd>
+		<cmd input="/Triboulex">
+		    <if advanced="$Triboulex=On">
+			    <setvar name="Triboulex" value="Off" />
+			    <setvar name="Flash" value="0" />
+			    <command>/oe remove defeats</command>
+			    <command>/autows stop</command>
+			</if>
+			<else>
+			    <setvar name="Triboulex" value="On" />
+			    <setvar name="Flash" value="1" />
+			    <setvar name="Weapon" value="R" />
+			    <command>/oe add defeats|/Triboulex</command>
+				<command>/addon load autows</command>
+			    <command delay="1000">/autows start</command>
+				<command delay="1000">/autows tpMax 999</command>
+				<command delay="1000">/autows set "Knights of Round"</command>
+			</else>
+		</cmd>
+		<cmd input="/Skomora">
+		    <if advanced="$Skomora=On">
+			    <setvar name="Skomora" value="Off" />
+			    <setvar name="Flash" value="0" />
+			    <command>/oe remove defeats</command>
+			    <command>/autows stop</command>
+			</if>
+			<else>
+			    <setvar name="Skomora" value="On" />
+			    <setvar name="Flash" value="1" />
+			    <setvar name="Weapon" value="R" />
+			    <command>/oe add defeats|/Skomora</command>
+				<command>/addon load autows</command>
+			    <command delay="1000">/autows start</command>
+				<command delay="1000">/autows tpMax 999</command>
+				<command delay="1000">/autows set "Knights of Round"</command>
+			</else>
+		</cmd>
+		<cmd input="/ami">
+		    <if advanced="$Ami=On">
+			    <setvar name="Ami" value="Off" />
+			    <setvar name="Ami.TP" value="3000" />
+				<command>/oe remove but misses the Aminon</command>
+			    <command>/oe remove spell fails</command>
+			    <command>/oe remove defeats the Aminon</command>
+			    <command>/oe remove Aminon falls</command>
+				<command>/oe remove %p_name was defeated</command>
+				<command>/oe remove %p_name hits the</command>
+				<command>/oe remove %p_name misses the</command>
+				<command>/oe remove %p_name readies</command>
+				<command>/repeat stop</command>
+			</if>
+			<else>
+			    <setvar name="Ami" value="On" />
+			    <setvar name="Ami.TP" value="999" />
+			    <setvar name="Ami.Post.WS" value="1" />
+			    <setvar name="Weapon" value="R" />
+			    <setvar name="Cure" value="CureEnmity" />
+				<command>/oe add but misses the Aminon|/miss</command>
+				<command>/oe add spell fails|/fail</command>
+				<command>/oe add defeats the Aminon|/Ami</command>
+				<command>/oe add Aminon falls|/Ami</command>
+				<command>/oe add %p_name was defeated|/Ami</command>
+				<command>/oe add %p_name hits the|/exec Sortie/Attackoff</command>
+				<command>/oe add %p_name misses the|/exec Sortie/Attackoff</command>
+				<command>/oe add %p_name readies|/Ami.Post.WS</command>
+				<command>/repeat set /Ami.WS</command>
+				<command>/repeat cycle 5000</command>
+				<command>/addon load autows</command>
+				<command delay="1000">/autows set "Knights of Round"</command>
+				<command delay="1500">/autows tpMax 999</command>
+				<command delay="2000">/repeat start</command>
+				<command delay="2500">/load No-ckback</command>
+			</else>
+		</cmd>
+		<cmd input="/miss">
+			<addtochat color="3">==== Missed WS====</addtochat>
+		</cmd>
+		<cmd input="/fail">
+			<addtochat color="3">==== Absorb-TP fail ====</addtochat>
+		</cmd>
+	    <cmd input="/ami.tp ">
+			<setvar name="Ami.TP" value="%arg1" />
+		</cmd>
+	    <cmd input="/ami.ws">
+			<if p_tp=">$Ami.TP">
+				<command>/a Aminon</command>
+			</if>
+		</cmd>
+	    <cmd input="/ami.post.ws">
+			<if advanced="$Ami.Post.WS=1">
+			    <setvar name="Ami.Post.WS" value="2" />
+				<command>/exec Sortie/Aminon-post-PLD</command>
+			</if>
+			<elseif advanced="$Ami.Post.WS=2">
+			    <setvar name="Ami.Post.WS" value="3" />
+				<command>/exec Sortie/Aminon-post-PLD2</command>
+			</elseif>
+			<else>
+			    <setvar name="Ami.Post.WS" value="1" />
+				<command>/exec Sortie/Aminon-post-PLD3</command>
+			</else>
+		</cmd>
+	    <cmd input="/Imperator">
+		    <if p_tp=">999">
+			    <command>/ws Imperator</command>
+			</if>
+		</cmd>
+		<cmd input="/engageweapon">
+		    <if advanced="$EngageWeapon=AE">
+			    <setvar name="EngageWeapon" value="S" />
+			</if>
+		    <elseif advanced="$EngageWeapon=S">
+			    <setvar name="EngageWeapon" value="M" />
+			</elseif>
+			<else>
+			    <setvar name="EngageWeapon" value="AE" />
+			</else>
+			<addtochat color="7">EngageWeapon now $EngageWeapon</addtochat>
+		</cmd>
+		<cmd input="/ew">
+		    <if advanced="$EW=On">
+			    <setvar name="EW" value="OFF" />
+			</if>
+			<else>
+			    <setvar name="EW" value="ON" />
+			</else>
+			<addtochat color="7">EW now $EW</addtochat>
+		</cmd>
+	    <cmd input="/aw">
+		    <if advanced="$AW=Off">
+			    <setvar name="AW" value="On" />
+			    <command>/autows start</command>
+			</if>
+			<else>
+			    <setvar name="AW" value="Off" />
+				<command>/autows stop</command>
+			</else>
+		</cmd>
+	    <cmd input="/nn">
+		    <if advanced="$nn=on">
+			    <setvar name="nn" value="Off" />
+			    <command>/unload No-ckback</command>
+			</if>
+			<else>
+			    <setvar name="nn" value="On" />
+				<command>/load No-ckback</command>
+			</else>
+		</cmd>
+	</inputcommands>
+</ashitacast>
